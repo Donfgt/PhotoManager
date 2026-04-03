@@ -1,0 +1,32 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 打包相关
+dist/
+build/
+*.spec
+__pyinstaller/
+
+# 运行时生成的数据目录（这些不应该上传到仓库）
+templates/
+schools/
+packages/
+
+# 开发工具配置（如 VSCode、PyCharm）
+.vscode/
+.idea/
+*.swp
+
+# 临时文件
+*.log
+*.tmp
+
+# 如果有虚拟环境
+venv/
+env/
+ENV/
+
+# 如果有 PyQt5 生成的 UI 文件（如果有 .ui 文件）
+*.ui.py
